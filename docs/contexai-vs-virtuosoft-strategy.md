@@ -162,7 +162,7 @@ About    Practices ▾    Services ▾    Agentic AI    Industries ▾    Insigh
 - v2 Palette ribbon (DONE — landed today)
 - 11-segment color bar across all pages (DONE)
 - Per-card palette colors on Services / Insights / Testimonials / Join (DONE)
-- Practice colors used consistently: Banking=Teal · Real Estate=Parrot · Energy=Cnergyico Flame · Accreditation=Royal Purple
+- Practice colors used consistently: Banking=Teal · Real Estate=Parrot · Energy=Flame · Accreditation=Royal Purple
 - Add palette-color category tags on each new service tile
 
 ---

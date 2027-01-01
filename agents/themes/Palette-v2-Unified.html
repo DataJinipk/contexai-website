@@ -11,7 +11,7 @@
     --teal:          #00BCD4;  --teal-dark:     #00838F;  --teal-soft:     #E0F7FA;
     --parrot:        #00C853;  --parrot-dark:   #1B5E20;  --parrot-soft:   #DCFCE7;
     --flame:         #FFC400;  --flame-dark:    #FF8F00;  --flame-soft:    #FFF3D6;
-    --cnergyico:     #F26122;  --cnergyico-navy:#0D1B3F;  --cnergyico-soft:#FFE3D6;
+    --flame-energy:     #F26122;  --ink-navy:#0D1B3F;  --flame-energy-soft:#FFE3D6;
     --purple:        #9C27B0;  --purple-dark:   #6A1B9A;  --purple-soft:   #F3E5F5;
     --lemon:         #FFEE58;  --lemon-dark:    #FDD835;  --lemon-soft:    #FFFDE7;
     --lime:          #C6FF00;  --lime-dark:     #AEEA00;  --lime-soft:     #F4FFD1;
@@ -25,7 +25,7 @@
       linear-gradient(90deg, rgba(10,14,26,0.04) 1px, transparent 1px);
     background-size: 100% 100%, 60px 60px, 60px 60px;
     color:var(--ink); }
-  header { background:linear-gradient(135deg, var(--purple-dark) 0%, var(--magenta) 22%, var(--cnergyico) 45%, var(--flame) 65%, var(--lime) 82%, var(--teal) 100%);
+  header { background:linear-gradient(135deg, var(--purple-dark) 0%, var(--magenta) 22%, var(--flame-energy) 45%, var(--flame) 65%, var(--lime) 82%, var(--teal) 100%);
     color:white; padding:36px 40px; }
   header h1 { margin:0; font-size:34px; font-weight:700; letter-spacing:-0.01em; }
   header .sub { margin-top:8px; opacity:0.95; font-size:18px; }
@@ -40,7 +40,7 @@
   .family .role { font-size:14px; color:#595959; margin-bottom:16px; }
   .family.banking h2  { color:var(--teal-dark); }
   .family.realest h2  { color:var(--parrot-dark); }
-  .family.energy h2   { color:var(--cnergyico-navy); }
+  .family.energy h2   { color:var(--ink-navy); }
   .family.accred h2   { color:var(--purple-dark); }
   .family.lemon h2    { color:#7F6000; }
   .family.lime h2     { color:#33691E; }
@@ -132,12 +132,12 @@
 
 <!-- 4. CNERGYICO (Energy) -->
 <div class="family energy">
-  <h2>Cnergyico Flame &amp; Navy &mdash; Energy &amp; Petrochemicals</h2>
+  <h2>Flame &amp; Navy &mdash; Energy &amp; Petrochemicals</h2>
   <div class="role">Energy practice, Cnergyico client &mdash; brand-true colors.</div>
   <div class="ramp">
-    <div class="chip dark" style="background:#0D1B3F;"><span class="name">Cnergyico Navy</span><span class="hex">#0D1B3F</span><span class="var">--cnergyico-navy</span></div>
-    <div class="chip dark" style="background:#F26122;"><span class="name">Cnergyico Flame</span><span class="hex">#F26122</span><span class="var">--cnergyico</span></div>
-    <div class="chip light" style="background:#FFE3D6;"><span class="name">Flame Soft</span><span class="hex">#FFE3D6</span><span class="var">--cnergyico-soft</span></div>
+    <div class="chip dark" style="background:#0D1B3F;"><span class="name">Ink / Navy</span><span class="hex">#0D1B3F</span><span class="var">--ink-navy</span></div>
+    <div class="chip dark" style="background:#F26122;"><span class="name">Flame</span><span class="hex">#F26122</span><span class="var">--flame-energy</span></div>
+    <div class="chip light" style="background:#FFE3D6;"><span class="name">Flame Soft</span><span class="hex">#FFE3D6</span><span class="var">--flame-energy-soft</span></div>
     <div class="chip light" style="background:white;border:2px solid #F26122;"><span class="name" style="color:#0D1B3F;">Border</span><span class="hex" style="color:#0D1B3F;">on white</span></div>
   </div>
 </div>
@@ -220,7 +220,7 @@
   <div class="map-grid">
     <div class="map" style="background:linear-gradient(135deg,#00838F,#00BCD4);"><div class="who">Banking</div><div class="what">Teal &middot; Client-MFB anchor</div></div>
     <div class="map" style="background:linear-gradient(135deg,#1B5E20,#00C853);"><div class="who">Real Estate</div><div class="what">Parrot Green &middot; TSH anchor</div></div>
-    <div class="map" style="background:linear-gradient(135deg,#0D1B3F,#F26122);"><div class="who">Energy &amp; Petrochem</div><div class="what">Cnergyico Flame &middot; Cnergyico anchor</div></div>
+    <div class="map" style="background:linear-gradient(135deg,#0D1B3F,#F26122);"><div class="who">Energy &amp; Petrochem</div><div class="what">Flame &middot; Cnergyico anchor</div></div>
     <div class="map" style="background:linear-gradient(135deg,#6A1B9A,#9C27B0);"><div class="who">Accreditation</div><div class="what">Royal Purple &middot; CIP anchor</div></div>
   </div>
   <h2 style="margin-top:22px;">New v2 accents &mdash; usage guidance</h2>

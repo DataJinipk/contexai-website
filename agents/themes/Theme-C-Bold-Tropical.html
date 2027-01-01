@@ -21,10 +21,10 @@
     --flame:         #FFC400;
     --flame-dark:    #FF8F00;
     --flame-soft:    #FFF3D6;
-    /* Cnergyico Flame — Energy */
-    --cnergyico:     #F26122;
-    --cnergyico-navy:#0D1B3F;
-    --cnergyico-soft:#FFE3D6;
+    /* Flame — Energy */
+    --flame-energy:     #F26122;
+    --ink-navy:#0D1B3F;
+    --flame-energy-soft:#FFE3D6;
     /* Royal Purple — Accreditation */
     --purple:        #9C27B0;
     --purple-dark:   #6A1B9A;
@@ -48,7 +48,7 @@
   * { box-sizing: border-box; }
   body { font-family: 'Segoe UI', Arial, sans-serif; background:var(--bg);
     margin:0; padding:0; color:var(--ink); }
-  header { background:linear-gradient(135deg,var(--purple-dark) 0%,var(--cnergyico) 50%,var(--flame) 100%);
+  header { background:linear-gradient(135deg,var(--purple-dark) 0%,var(--flame-energy) 50%,var(--flame) 100%);
     color:white; padding:24px 36px; }
   header h1 { margin:0; font-size:26px; font-weight:700; }
   header .sub { margin-top:4px; opacity:0.92; font-size:13px; }
@@ -71,13 +71,13 @@
     box-shadow:0 2px 8px rgba(0,0,0,0.06); }
   .practice-section.banking  { border-left-color:var(--teal); }
   .practice-section.real-est { border-left-color:var(--parrot); }
-  .practice-section.energy   { border-left-color:var(--cnergyico); }
+  .practice-section.energy   { border-left-color:var(--flame-energy); }
   .practice-section.accred   { border-left-color:var(--purple); }
   .practice-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; flex-wrap:wrap; gap:10px; }
   .practice-head .name { font-size:17px; font-weight:700; }
   .practice-section.banking  .practice-head .name { color:var(--teal-dark); }
   .practice-section.real-est .practice-head .name { color:var(--parrot-dark); }
-  .practice-section.energy   .practice-head .name { color:var(--cnergyico-navy); }
+  .practice-section.energy   .practice-head .name { color:var(--ink-navy); }
   .practice-section.accred   .practice-head .name { color:var(--purple-dark); }
   .practice-head code { font-size:11px; background:#FFF8E1; padding:3px 8px; border-radius:4px; color:#7F6000; }
   .practice-body { display:grid; grid-template-columns:1.1fr 1fr; gap:14px; margin-bottom:14px; }
@@ -87,8 +87,8 @@
   .card.banking-client { border-top-color:var(--teal); border-left:4px solid var(--flame); background:linear-gradient(180deg,#fff 95%,var(--flame-dark) 100%); }
   .card.real-est-lead   { border-top-color:var(--parrot); }
   .card.real-est-client { border-top-color:var(--parrot); border-left:4px solid var(--parrot-dark); background:linear-gradient(180deg,#fff 95%,var(--parrot-dark) 100%); }
-  .card.energy-lead   { border-top-color:var(--cnergyico); }
-  .card.energy-client { border-top-color:var(--cnergyico); border-left:4px solid var(--cnergyico-navy); background:linear-gradient(180deg,#fff 95%,var(--flame) 100%); }
+  .card.energy-lead   { border-top-color:var(--flame-energy); }
+  .card.energy-client { border-top-color:var(--flame-energy); border-left:4px solid var(--ink-navy); background:linear-gradient(180deg,#fff 95%,var(--flame) 100%); }
   .card.accred-lead   { border-top-color:var(--purple); }
   .card.accred-client { border-top-color:var(--purple); border-left:4px solid var(--purple-dark); background:linear-gradient(180deg,#fff 95%,var(--flame) 100%); }
   .card h2 { margin:0 0 4px 0; font-size:15px; font-weight:700; }
@@ -149,8 +149,8 @@
       <code>ContexAi_Agents\Energy\</code>
     </div>
     <div class="practice-body">
-      <div class="card energy-lead"><span class="tag">PRACTICE LEAD</span><h2 style="color:var(--cnergyico-navy);">energy-petrochem-lead</h2><p>5 SMEs · margin-architect · alchemist · sentinel · constructor · trader.</p></div>
-      <div class="card energy-client"><span class="tag">CLIENT TEAM · FUTURE</span><h2 style="color:var(--cnergyico-navy);">Cnergyico Agents Team</h2><p>Cnergyico PK · refinery, petrochem, retail, trading.</p></div>
+      <div class="card energy-lead"><span class="tag">PRACTICE LEAD</span><h2 style="color:var(--ink-navy);">energy-petrochem-lead</h2><p>5 SMEs · margin-architect · alchemist · sentinel · constructor · trader.</p></div>
+      <div class="card energy-client"><span class="tag">CLIENT TEAM · FUTURE</span><h2 style="color:var(--ink-navy);">Cnergyico Agents Team</h2><p>Cnergyico PK · refinery, petrochem, retail, trading.</p></div>
     </div>
   </div>
 
@@ -174,9 +174,9 @@
     <div class="swatch"><div class="sw" style="background:#AEEA00;"></div><div class="name">Lime Dark</div><div class="hex">#AEEA00</div></div></div><div class="name">Flame Yellow</div><div class="hex">#FFC400</div></div>
     <div class="swatch"><div class="sw" style="background:#00C853;"></div><div class="name">Parrot Green</div><div class="hex">#00C853</div></div>
     <div class="swatch"><div class="sw" style="background:#00BCD4;"></div><div class="name">Tropical Teal</div><div class="hex">#00BCD4</div></div>
-    <div class="swatch"><div class="sw" style="background:#F26122;"></div><div class="name">Cnergyico Flame</div><div class="hex">#F26122</div></div>
+    <div class="swatch"><div class="sw" style="background:#F26122;"></div><div class="name">Flame</div><div class="hex">#F26122</div></div>
     <div class="swatch"><div class="sw" style="background:#9C27B0;"></div><div class="name">Royal Purple</div><div class="hex">#9C27B0</div></div>
-    <div class="swatch"><div class="sw" style="background:#0D1B3F;"></div><div class="name">Cnergyico Navy</div><div class="hex">#0D1B3F</div></div>
+    <div class="swatch"><div class="sw" style="background:#0D1B3F;"></div><div class="name">Ink / Navy</div><div class="hex">#0D1B3F</div></div>
     <div class="swatch"><div class="sw" style="background:#1B5E20;"></div><div class="name">Parrot Dark</div><div class="hex">#1B5E20</div></div>
     <div class="swatch"><div class="sw" style="background:#FF8F00;"></div><div class="name">Flame Dark</div><div class="hex">#FF8F00</div></div>
   </div>
@@ -187,7 +187,7 @@
     <div class="swatch"><div class="sw" style="background:#FCE4EC;"></div><div class="name">Magenta Soft</div><div class="hex">#FCE4EC</div></div>
   </div>
 
-<footer>Theme C · Vivid tropical · Teal for Banking · Parrot for RE · Cnergyico Flame for Energy · Purple for Accreditation</footer>
+<footer>Theme C · Vivid tropical · Teal for Banking · Parrot for RE · Flame for Energy · Purple for Accreditation</footer>
 
 </body>
 </html>

@@ -156,7 +156,7 @@ Things to keep / replicate:
 - **v2 palette ribbon** at the top of every page — distinctive, immediately recognizable
 - **Per-card palette colors** — Services tabs, Insights, Agentic AI, Join cards
 - **"Showcase Your Agent" gradient style** — soft warm tinted-cream backgrounds with vibrant edge — now applied broadly
-- **Practice-color theming** — Banking=Teal, Real Estate=Parrot, Energy=Cnergyico Flame, Accreditation=Royal Purple — fully consistent across hero, ribbon, anchor tiles, and case studies
+- **Practice-color theming** — Banking=Teal, Real Estate=Parrot, Energy=Flame, Accreditation=Royal Purple — fully consistent across hero, ribbon, anchor tiles, and case studies
 - **Confidentiality posture** — "Confidential" anchors with sector descriptors is the right balance of credible-but-discreet
 - **Site-wide top nav** — sticky, consistent on all 19 sub-pages, mobile-responsive
 - **Filterable case-studies gallery** — production-grade interaction, URL hash sync, color-coded pills
